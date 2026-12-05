@@ -1,0 +1,31 @@
+# Virtual environments & Python caches
+.venv/
+.venv_x/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Environment & secrets
+.env
+.env.*
+!.env.example
+!backend/.env.example
+!frontend/.env.example
+.streamlit/secrets.toml
+
+# OS & IDE metadata
+.DS_Store
+.vscode/
+.idea/
+
+# Logs, temporary files & local backups
+*.log
+tmp/
+backup_v1/
+CoolPredict-X-Release.zip
+
+# Large generated datasets & model binaries (reproducible via scripts/run_all_experiments.py)
+data/*.csv
+models/*.joblib
+experiments_output/
